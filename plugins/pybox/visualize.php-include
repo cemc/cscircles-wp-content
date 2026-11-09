@@ -112,6 +112,20 @@ var python3_backend_script = '../action-optv3.php';
 <a href="<?php echo cscurl('contact'); ?>">Contact Us</a>
 </p>
 
+  <!-- Link to the newer Python visualizer on pythontutor.com -->
+  <div style="max-width: 720px; margin: 12px auto 16px auto;
+    padding: 10px 16px; background-color: #fffbe0;
+    border: 1px solid #e0d38a; border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif; font-size: 15px;
+    line-height: 1.45; color: #333333; text-align: center;">
+    <b>Newer version:</b> try the
+    <a href="https://pythontutor.com/python-compiler.html"
+       style="color: #0b57d0; text-decoration: underline;">Python
+    visualizer on pythontutor.com</a>, which runs newer Python versions, supports more data structures, advanced language features, and 
+    Java, C, C++, and JavaScript.
+  </div>
+
+
 <div id="pyInputPane">
 
 Write your Python 3 code here:
@@ -320,7 +334,7 @@ to receive occasional announcements.
 <p>For more information about this tool (including Python 2 usage), visit <a href="http://www.pythontutor.com/">www.pythontutor.com</a>.</p>
 
 <p style="margin-top: 8px;">
-Original tool &copy; 2010-2013 <a href="http://www.pgbovine.net/">Philip Guo</a>. 
+Original tool &copy; 2010-2013 <a href="http://pg.ucsd.edu/">Philip Guo</a>. 
 This version by <a href="http://cscircles.cemc.uwaterloo.ca">CS Circles</a>.
 </p>
 
